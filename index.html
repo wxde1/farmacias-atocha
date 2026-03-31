@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farmacias Atocha</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    text-align:center;
+    background-color:#f5f8ff;
+    scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg, #0d47a1, #e91e63);
+    color:white;
+    padding:60px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.logo{
+    width:120px;
+    border-radius:15px;
+    background:white;
+    padding:10px;
+}
+
+.eslogan{
+    font-size:20px;
+}
+
+.botones{
+    margin-top:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    margin:5px;
+    background:#e91e63;
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#c2185b;
+    transform:scale(1.05);
+}
+
+.insta{
+    background:#d81b60;
+}
+
+.insta:hover{
+    background:#ad1457;
+}
+
+/* SECCIONES */
+section{
+    padding:50px 20px;
+    animation: fadeUp 1.2s ease;
+}
+
+h2{
+    color:#0d47a1;
+}
+
+.servicios{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+    border-top:5px solid #e91e63;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* SUCURSALES */
+.sucursales{
+    background:#e3f2fd;
+}
+
+iframe{
+    width:90%;
+    height:300px;
+    border-radius:15px;
+    margin:15px 0;
+}
+
+/* CONTACTO */
+.contacto{
+    background:#0d47a1;
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    background:#e91e63;
+    color:white;
+    padding:15px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    font-size:22px;
+    text-decoration:none;
+    box-shadow:0px 5px 10px rgba(0,0,0,0.3);
+}
+
+/* ANIMACIONES */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Farmacias Atocha" class="logo">
+    <h1>Farmacias Atocha</h1>
+    <p class="eslogan">“Cuidamos de ti”</p>
+
+    <div class="botones">
+        <a href="#contacto" class="btn">Contáctanos</a>
+        <a href="https://instagram.com/farmaciasatochazacatecas" target="_blank" class="btn insta">Instagram</a>
+    </div>
+</header>
+
+<section>
+    <h2>Sobre Nosotros</h2>
+    <p>
+    Empresa local con más de 20 años comprometida con la salud comunitaria en Zacatecas.
+    Atención cercana, confiable y precios accesibles para todas las familias.
+    </p>
+</section>
+
+<section>
+    <h2>Nuestros Servicios</h2>
+    <div class="servicios">
+        <div class="card">💊 Medicamentos genéricos</div>
+        <div class="card">🩺 Consultas médicas</div>
+        <div class="card">👩‍⚕️ Atención personalizada</div>
+        <div class="card">💲 Precios accesibles</div>
+        <div class="card">👁️ Examen de la vista</div>
+        <div class="card">❤️ Toma de signos vitales</div>
+        <div class="card">💉 Aplicación de inyecciones</div>
+        <div class="card">🔥 Hasta 70% de descuento en medicamentos</div>
+    </div>
+</section>
+
+<section class="sucursales">
+    <h2>Nuestras Sucursales</h2>
+
+    <p><strong>Sucursal Zacatecas:</strong><br>
+    Bolaños 259, Zona A, 5 Señores, Zacatecas</p>
+
+    <iframe src="https://www.google.com/maps?q=Bolaños+259+Zona+A+5+Señores+Zacatecas&output=embed"></iframe>
+
+    <p><strong>Sucursal Guadalupe:</strong><br>
+    Luis Moya #4-B Esq. Vialidad Arroyo de la Plata, Guadalupe</p>
+
+    <iframe src="https://www.google.com/maps?q=Luis+Moya+4B+Guadalupe+Zacatecas&output=embed"></iframe>
+</section>
+
+<section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>Email: farmaciasatocha26@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Farmacias Atocha | Todos los derechos reservados</p>
+</footer>
+
+<!-- CAMBIA EL NÚMERO -->
+<a class="whatsapp" href="https://wa.me/4271124627" target="_blank">💬</a>
+
+</body>
+</html>
